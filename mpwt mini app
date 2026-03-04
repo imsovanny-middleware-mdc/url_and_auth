@@ -1,0 +1,8 @@
+Please double‑check that the API endpoint URL and Authorization Token are correct :
+mpwt mini app :
+
++URL :
+https://uat-api-app.mpwt.gov.kh/api/mini-app/acleda/generate-link
+
++ Authorization :
+Bearer UAT-MiniApp1r9scnHvXGwMuLMjesJmjuja7wPM4flckQBmAZNspQmoyMBqLJw5jgikv60l1izP
